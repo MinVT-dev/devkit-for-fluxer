@@ -1,0 +1,78 @@
+{
+  "reviewed": false,
+  "effective_date": "2027-01-01",
+  "language": "en",
+  "theme_color": "#4641d9",
+  "instance": {
+    "name": "Example Chat",
+    "url": "https://chat.example.com",
+    "about": "",
+    "signup": "invite",
+    "status_url": ""
+  },
+  "operator": {
+    "name": "",
+    "kind": "person",
+    "address": "",
+    "country": "",
+    "registration_number": "",
+    "vat_id": ""
+  },
+  "contact": {
+    "support": "",
+    "privacy": "",
+    "abuse": "",
+    "legal": "",
+    "security": "",
+    "languages": "English"
+  },
+  "law": {
+    "region": "eu",
+    "governing": "",
+    "authority_name": "",
+    "authority_url": ""
+  },
+  "hosting": {
+    "provider": "",
+    "country": "",
+    "uploads_provider": "",
+    "uploads_country": "",
+    "backup_provider": "",
+    "backup_country": "",
+    "backup_days": null,
+    "disk_encrypted": false,
+    "backups_encrypted": false
+  },
+  "retention": {
+    "deletion_grace_days": 14,
+    "last_ip_days": 90,
+    "session_ip_days": 0,
+    "report_days": 365,
+    "server_log_days": null
+  },
+  "features": {
+    "voice": true,
+    "date_of_birth": true,
+    "link_previews": true,
+    "email_provider": "",
+    "push_relay": false,
+    "own_push": false,
+    "gif_search": false,
+    "youtube_previews": false,
+    "bluesky": false,
+    "sso_provider": "",
+    "payments": false,
+    "geoip": false,
+    "breached_password_check": false,
+    "file_hash_check": false
+  },
+  "rules": {
+    "minimum_age": 16,
+    "adult_content": "marked",
+    "extra": []
+  },
+  "software": {
+    "modified": false,
+    "source_url": "https://github.com/fluxerapp/fluxer"
+  }
+}

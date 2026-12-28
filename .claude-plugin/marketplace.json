@@ -1,0 +1,13 @@
+{
+  "name": "devkit-for-fluxer",
+  "owner": { "name": "MinVT-dev", "url": "https://github.com/MinVT-dev" },
+  "description": "Skills for building on Fluxer and running your own instance",
+  "plugins": [
+    {
+      "name": "devkit-for-fluxer",
+      "source": "./",
+      "description": "Build bots and webhooks for Fluxer with a checked API reference, and make the terms, privacy, guidelines and status pages a self-hosted Fluxer instance needs.",
+      "category": "development"
+    }
+  ]
+}

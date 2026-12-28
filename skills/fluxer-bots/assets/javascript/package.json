@@ -1,0 +1,9 @@
+{
+  "name": "my-fluxer-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node --env-file-if-exists=.env bot.js" },
+  "dependencies": { "@fluxerjs/core": "3.5.0" }
+}

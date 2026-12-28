@@ -1,0 +1,10 @@
+{
+  "name": "devkit-for-fluxer",
+  "version": "1.0.0",
+  "description": "Build bots and webhooks for Fluxer with a checked API reference, and make the terms, privacy, guidelines and status pages a self-hosted Fluxer instance needs.",
+  "author": { "name": "MinVT-dev", "url": "https://github.com/MinVT-dev" },
+  "homepage": "https://github.com/MinVT-dev/devkit-for-fluxer",
+  "repository": "https://github.com/MinVT-dev/devkit-for-fluxer",
+  "license": "MIT",
+  "keywords": ["fluxer", "bot", "webhook", "api", "gateway", "self-hosting", "privacy-policy", "terms-of-service", "status-page"]
+}

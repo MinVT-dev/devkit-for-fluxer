@@ -1,0 +1,33 @@
+name: Status page
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: status
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check the instance and build the page
+        run: python3 status_page.py check status --state-from https://status.example.com/api/state.json
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: status/public
+      - id: deploy
+        uses: actions/deploy-pages@v5
